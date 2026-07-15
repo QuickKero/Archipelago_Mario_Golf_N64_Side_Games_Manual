@@ -1,0 +1,20 @@
+name: Quickhand
+description: Default template created by the Manual Builder tool
+
+game: Manual_MarioGolfN64SideGames_QuickKero
+
+Manual_MarioGolfN64SideGames_QuickKero:
+    progression_balancing: 50
+    accessibility: items
+    
+    # Sets the number of Stars/Ring Shot holes needed to goal.
+    # Default is 10, can range from 1 to 36 (every Ring Shot hole in the game)
+    goal_stars: 10
+    
+    # These options are for enabling Transfer Pak characters from the Mario Golf Game Boy Color game
+    # These characters are from the RPG story mode, so they could be the worst or best character in your roster.
+    # For example, A Level 17 Sherry can have Plum's stats and a Level 70 Kid can have Metal Mario's stats. Max level in those games is 99.
+    GBC_Joe: false
+    GBC_Kid: false
+    GBC_Sherry: false
+    GBC_Azalea: false
